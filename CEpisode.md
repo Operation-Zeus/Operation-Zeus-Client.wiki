@@ -12,7 +12,7 @@ Unparsed release `Date`.
 ### description
 HTML `String`, used as the episode summary. 
 
-Usually the same as summary.
+Usually the same as [summary](https://github.com/Operation-Zeus/Operation-Zeus-Client/wiki/CEpisode#summary).
 
 ### guid
 A unique id given by iTunes.
@@ -39,7 +39,7 @@ A parsed release `Date` object as a `String` (MMMM DD, YYYY)
 Displayed on the episode tile.
 
 ### summary
-HTML `String`, usually the same as description
+HTML `String`, usually the same as [description](https://github.com/Operation-Zeus/Operation-Zeus-Client/wiki/CEpisode#description)
 
 ### title
 Title of the episode. (duh)
